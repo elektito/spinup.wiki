@@ -1,4 +1,4 @@
-## General usage:
+## General usage
 
     spinup [create] descriptors [-- descriptors]...
 
