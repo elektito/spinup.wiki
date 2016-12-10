@@ -13,4 +13,4 @@ Descriptors are any number of the following:
 
 This will launch three machines: an Ubuntu machine with 2GiB of RAM and 2 CPUs, a CoreOS machine with 2GiB of RAM and one CPU, and a CoreOS machine with 4GiB of RAM and 6 CPUs.
 
-    spinup 2G 2cpus -- ubuntu 2G 1cpus -- coreos 4G 6cpus
+    spinup :master 2G 2cpus -- :node1 ubuntu 2G 1cpus -- :node2 coreos 4G 6cpus
